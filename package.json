@@ -1,0 +1,14 @@
+{
+  "name": "ui-playwright-saucedemo",
+  "version": "1.0.0",
+  "description": "Playwright UI tests for SauceDemo - login and add to cart features",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "typescript": "^5.0.0"
+  }
+}
